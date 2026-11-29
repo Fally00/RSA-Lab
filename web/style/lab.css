@@ -71,9 +71,20 @@ a {
 }
 
 .logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
   font-weight: 800;
   font-size: 22px;
-  letter-spacing: -.01em
+  letter-spacing: -.01em;
+  height: 100%
+}
+
+.logo img {
+  display: block;
+  width: auto;
+  height: 46px;
+  max-width: 48px
 }
 
 .nav {
